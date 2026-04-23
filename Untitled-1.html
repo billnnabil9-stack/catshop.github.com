@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Quicksand', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #e4cba6 0%, #FED7AA 100%); }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl">🐾</span>
+                <h1 class="text-xl font-bold text-orange-600">PawfectStore</h1>
+            </div>
+            <div class="hidden md:flex space-x-8 font-semibold text-gray-700">
+                <a href="#" class="hover:text-orange-500">Adopsi</a>
+                <a href="#" class="hover:text-orange-500">Makanan</a>
+                <a href="#" class="hover:text-orange-500">Aksesoris</a>
+                <a href="#" class="hover:text-orange-500">Kontak</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <button class="p-2 hover:bg-gray-100 rounded-full">🔍</button>
+                <button class="bg-orange-500 text-white px-5 py-2 rounded-full hover:bg-orange-600 transition">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-gradient py-16">
+        <div class="container mx-auto px-6 flex flex-col md:row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 leading-tight mb-6">
+                    Temukan Sahabat Bulu & Perlengkapan Terbaiknya!
+                </h2>
+                <p class="text-lg text-gray-700 mb-8">
+                    Koleksi kucing sehat bersertifikat dan perlengkapan premium untuk anabul kesayangan Anda.
+                </p>
+                <div class="flex space-x-4">
+                    <button class="bg-orange-600 text-white px-8 py-3 rounded-xl font-bold shadow-lg hover:bg-orange-700">Cari Kucing</button>
+                    <button class="bg-white text-orange-600 border-2 border-orange-600 px-8 py-3 rounded-xl font-bold hover:bg-orange-50">Belanja Alat</button>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="w-80 h-80 bg-white rounded-full flex items-center justify-center shadow-2xl border-8 border-orange-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cute Cat" class="object-cover w-full h-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 container mx-auto px-6">
+        <h3 class="text-2xl font-bold text-gray-800 mb-8 text-center">Kategori Pilihan</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition cursor-pointer border border-gray-100">
+                <div class="text-4xl mb-3">🐱</div>
+                <p class="font-bold text-gray-700">Adopsi Kucing</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition cursor-pointer border border-gray-100">
+                <div class="text-4xl mb-3">🍖</div>
+                <p class="font-bold text-gray-700">Makanan</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition cursor-pointer border border-gray-100">
+                <div class="text-4xl mb-3">🧶</div>
+                <p class="font-bold text-gray-700">Mainan</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition cursor-pointer border border-gray-100">
+                <div class="text-4xl mb-3">🏠</div>
+                <p class="font-bold text-gray-700">Kandang</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-10">
+                <div>
+                    <h3 class="text-3xl font-bold text-gray-800">Lagi Ramai Dicari</h3>
+                    <p class="text-gray-500">Produk terlaris minggu ini</p>
+                </div>
+                <a href="#" class="text-orange-600 font-bold hover:underline">Lihat Semua →</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group border rounded-2xl overflow-hidden hover:shadow-xl transition">
+                    <div class="h-64 bg-gray-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=500&q=80" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-orange-500 uppercase">Perlengkapan</span>
+                        <h4 class="text-xl font-bold mt-1">Automatic Feeder V2</h4>
+                        <p class="text-gray-600 mt-2 text-sm">Pemberi makan otomatis dengan kontrol via smartphone.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-xl font-bold text-gray-800">Rp 450.000</span>
+                            <button class="bg-gray-800 text-white p-2 rounded-lg hover:bg-orange-600">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group border rounded-2xl overflow-hidden hover:shadow-xl transition">
+                    <div class="h-64 bg-gray-200 overflow-hidden">
+                        <img src="https://e10b2318c56218f4f75591457a0c4b8f.jpg"class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-orange-500 uppercase">Kucing</span>
+                        <h4 class="text-xl font-bold mt-1">British Shorthair</h4>
+                        <p class="text-gray-600 mt-2 text-sm">Usia 3 bulan, vaksin lengkap, karakter tenang.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-xl font-bold text-gray-800">Rp 5.200.000</span>
+                            <button class="bg-gray-800 text-white px-4 py-2 rounded-lg hover:bg-orange-600">Detail</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group border rounded-2xl overflow-hidden hover:shadow-xl transition">
+                    <div class="h-64 bg-gray-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=500&q=80" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-orange-500 uppercase">Makanan</span>
+                        <h4 class="text-xl font-bold mt-1">Premium Dry Food 2kg</h4>
+                        <p class="text-gray-600 mt-2 text-sm">Kaya protein untuk pertumbuhan bulu yang lebat.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-xl font-bold text-gray-800">Rp 185.000</span>
+                            <button class="bg-gray-800 text-white p-2 rounded-lg hover:bg-orange-600">🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <h4 class="text-xl font-bold mb-4">Pawfect Store</h4>
+                <p class="text-gray-400">Pusat kucing dan perlengkapan hewan nomor 1 di Indonesia. Mengedepankan kualitas dan kasih sayang.</p>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-4">Link Cepat</h4>
+                <ul class="text-gray-400 space-y-2">
+                    <li><a href="#" class="hover:text-white">Tentang Kami</a></li>
+                    <li><a href="#" class="hover:text-white">Syarat & Ketentuan</a></li>
+                    <li><a href="#" class="hover:text-white">Kebijakan Pengembalian</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-4">Berlangganan Newsletter</h4>
+                <div class="flex">
+                    <input type="email" placeholder="Email Anda" class="p-3 rounded-l-lg w-full text-gray-800 outline-none">
+                    <button class="bg-orange-600 px-4 rounded-r-lg hover:bg-orange-700">Daftar</button>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-800 text-gray-500">
+            &copy; 2026 Pawfect Store. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
